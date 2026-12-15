@@ -1,0 +1,40 @@
+{
+    "lastChangelogVersion": "1.10.0",
+    "packages": [
+        "npm:pi-hermes-memory",
+        "npm:pi-mcp-adapter",
+        "npm:pi-subagents",
+        "npm:pi-lsp-adapter",
+        "npm:@adeildo/pi-ask-questions",
+        "npm:cc-safety-net@2.9.6",
+        "npm:@narumitw/pi-plan-mode@0.66.2",
+        "npm:@gotgenes/pi-permission-system@52.1.0",
+        "./local/pi-sidebar-tui"
+    ],
+    "extensions": [
+        "-builtin:mcp",
+        "~/workstation/.pi/extensions"
+    ],
+    "skills": [],
+    "prompts": [],
+    "enableSkillCommands": true,
+    "defaultProvider": "xai",
+    "defaultModel": "grok-4.7",
+    "defaultThinkingLevel": "high",
+    "defaultTools": [
+        "+codemode"
+    ],
+    "shellCommandPrefix": "export GCX_AGENT_MODE=true GCX_AGENT_NAME=pi",
+    "notices": {
+        "cacheMisses": true,
+        "cacheWarming": true,
+        "compactionCosts": true,
+        "reasoningDrops": true
+    },
+    "extensionChangelogVersions": {
+        "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1",
+        "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
+        "{\"source\":\"npm:@narumitw/pi-plan-mode@0.66.2\",\"scope\":\"user\"}": "0.66.2",
+        "{\"source\":\"npm:@gotgenes/pi-permission-system@52.1.0\",\"scope\":\"user\"}": "52.1.0"
+    }
+}

@@ -17,7 +17,10 @@ layout {
         }
     }
     tab name="Neovim " {
-        pane command="nvim"
+        pane {
+            command "nvim"
+            args "self/me/TODO.md"
+        }
     }
     tab name="Shell " split_direction="vertical" {
         pane
