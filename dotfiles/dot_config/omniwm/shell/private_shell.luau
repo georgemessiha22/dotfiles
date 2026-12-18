@@ -1,0 +1,70 @@
+return {
+    profiles = {
+        default = {
+            theme = "catppuccin",
+            workspaceBar = {
+                position = "overlappingMenuBar",
+                windowLevel = "normal",
+                fullWidthNotchMode = "splitAroundNotch",
+                showItemBackgrounds = true,
+                solidBlackBackground = false,
+            },
+            center = {
+                "active-window",
+            },
+            leading = {
+                "apple-menu",
+                "app-menu",
+                "omniwm",
+                "workspaces",
+                "scratchpads",
+            },
+            trailing = {
+                "media",
+                "notifications",
+                "volume",
+                "status-item@keymapp",
+                "status-item@cloudflare-warp",
+                "wifi",
+                "battery-details",
+                "control-center",
+                "system-stats",
+                "clock",
+            },
+            widgets = {
+                ["status-item@keymapp"] = {
+                    bundleID = "io.zsa.keymapp",
+                    display = "themed",
+                    ordinal = 0.0,
+                },
+                ["status-item@cloudflare-warp"] = {
+                    bundleID = "com.cloudflare.1dot1dot1dot1.macos",
+                    display = "themed",
+                    ordinal = 10.0,
+                },
+            },
+            priority = {
+                "workspaces",
+                "app-menu",
+                "apple-menu",
+                "clock",
+                "control-center",
+                "omniwm",
+                "hidden-bar",
+                "battery-details",
+                "wifi",
+                "volume",
+                "notifications",
+                "scratchpads",
+                "system-stats",
+                "media",
+                "active-window",
+                "status-item@cloudflare-warp",
+                "status-item@keymapp",
+            },
+            hiddenBar = {
+                enabled = true,
+            },
+        },
+    },
+}

@@ -1,0 +1,228 @@
+{
+  "command_history": [
+    "qa",
+    "w",
+    "qa",
+    "e ~/.config/red/config.toml",
+    "w",
+    "qa",
+    "messages",
+    "config-diagnostics",
+    "qa",
+    "e ~/.local/share/nvim/mason/",
+    "bd",
+    "e ~/.local/share/nvim/site/pack/core/opt/GogoNvim/lsp/gopls.lua",
+    "w",
+    "bd",
+    "qa",
+    "config-diagnostics",
+    "NeoTree",
+    "qa",
+    "q",
+    "bd",
+    "buffer-delete",
+    "s .agents/",
+    "buffers",
+    "messages",
+    "q",
+    "qa"
+  ],
+  "search_history": [],
+  "picker_history": {
+    "command-palette": [
+      "file"
+    ],
+    "picker:Themes": [
+      "ca"
+    ]
+  },
+  "plugin_storage": {
+    "session_restore:latest:/Users/george/.config/red": {
+      "buffers": [
+        {
+          "cursor": {
+            "x": 0,
+            "y": 8
+          },
+          "dirty": false,
+          "index": 0,
+          "path": "/Users/george/.config/red/config.toml",
+          "viewport_top": 0
+        },
+        {
+          "cursor": {
+            "x": 11,
+            "y": 13
+          },
+          "dirty": false,
+          "index": 1,
+          "path": "/Users/george/.config/red/preferences.json",
+          "viewport_top": 1
+        }
+      ],
+      "current_buffer_index": 0,
+      "cwd": "/Users/george/.config/red",
+      "panels": {
+        "focused": null,
+        "panels": []
+      },
+      "saved_at": 1794023416,
+      "version": 2,
+      "window_layout": {
+        "active_window_id": 0,
+        "root": {
+          "buffer_index": 0,
+          "cx": 0,
+          "cy": 8,
+          "kind": "window",
+          "skipcol": 0,
+          "vleft": 0,
+          "vtop": 0,
+          "vx": 5,
+          "wrap": true
+        }
+      }
+    },
+    "session_restore:latest:/Users/george/projects/trcli": {
+      "buffers": [
+        {
+          "cursor": {
+            "x": 23,
+            "y": 274
+          },
+          "dirty": false,
+          "index": 0,
+          "path": "/Users/george/projects/trcli/trcli/commands/cmd_add_run.py",
+          "viewport_top": 261
+        },
+        {
+          "cursor": {
+            "x": 6,
+            "y": 257
+          },
+          "dirty": false,
+          "index": 1,
+          "path": "/Users/george/projects/trcli/trcli/data_classes/dataclass_testrail.py",
+          "viewport_top": 234
+        }
+      ],
+      "current_buffer_index": 1,
+      "cwd": "/Users/george/projects/trcli",
+      "panels": {
+        "focused": null,
+        "panels": []
+      },
+      "saved_at": 1794025881,
+      "version": 2,
+      "window_layout": {
+        "active_window_id": 0,
+        "root": {
+          "buffer_index": 1,
+          "cx": 6,
+          "cy": 23,
+          "kind": "window",
+          "skipcol": 0,
+          "vleft": 0,
+          "vtop": 234,
+          "vx": 6,
+          "wrap": true
+        }
+      }
+    },
+    "neotree:pane_session": {
+      "expanded": [
+        "."
+      ],
+      "selected": []
+    },
+    "project_search:history_by_cwd": {
+      "/Users/george/projects/trcli": [
+        "find"
+      ]
+    },
+    "session_restore:latest:/Users/george/projects/builder": {
+      "buffers": [
+        {
+          "cursor": {
+            "x": 8,
+            "y": 16
+          },
+          "dirty": false,
+          "index": 1,
+          "path": "/Users/george/projects/builder/cmd/migrate_test.go",
+          "viewport_top": 0
+        }
+      ],
+      "current_buffer_index": 1,
+      "cwd": "/Users/george/projects/builder",
+      "panels": {
+        "focused": null,
+        "panels": []
+      },
+      "saved_at": 1794025822,
+      "version": 2,
+      "window_layout": {
+        "active_window_id": 0,
+        "root": {
+          "buffer_index": 1,
+          "cx": 8,
+          "cy": 16,
+          "kind": "window",
+          "skipcol": 0,
+          "vleft": 0,
+          "vtop": 0,
+          "vx": 5,
+          "wrap": true
+        }
+      }
+    },
+    "session_restore:latest:/Users/george/.config": {
+      "buffers": [
+        {
+          "cursor": {
+            "x": 0,
+            "y": 19
+          },
+          "dirty": false,
+          "index": 0,
+          "path": "/Users/george/.config/red/preferences.json",
+          "viewport_top": 0
+        }
+      ],
+      "current_buffer_index": 0,
+      "cwd": "/Users/george/.config",
+      "panels": {
+        "focused": null,
+        "panels": []
+      },
+      "saved_at": 1794025978,
+      "version": 2,
+      "window_layout": {
+        "active_window_id": 0,
+        "root": {
+          "buffer_index": 0,
+          "cx": 0,
+          "cy": 19,
+          "kind": "window",
+          "skipcol": 0,
+          "vleft": 0,
+          "vtop": 0,
+          "vx": 6,
+          "wrap": true
+        }
+      }
+    },
+    "project_search:exported_panel": null
+  },
+  "last_seen_version": "0.11.1",
+  "panel_layouts": {},
+  "copilot_setup_hint_seen": false,
+  "welcome_completed": true,
+  "tutorial_progress": {
+    "curriculum_version": 1,
+    "track": "guided",
+    "lesson_index": 7,
+    "phase": 0,
+    "completed": true
+  }
+}

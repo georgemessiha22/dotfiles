@@ -23,6 +23,9 @@ keybind = super+ctrl+h=resize_split:left,10
 keybind = super+k=jump_to_prompt:1
 keybind = super+j=jump_to_prompt:-1
 
-theme = Catppuccin Macchiato
+# theme = Catppuccin Macchiato
 # theme = Nord
 # theme = Rose Pine Moon
+
+# Added by OmniWM app theming: follow OmniWM’s palette in light and dark
+theme = light:omniwm-light,dark:omniwm-dark
